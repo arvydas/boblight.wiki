@@ -68,3 +68,11 @@ Add it to autostart:
 ```sh
 sudo update-rc.d boblight defaults
 ```
+
+Now you can start, stop and restart boblight by issuing the following commands:
+
+```sh
+service boblight start
+service boblight stop
+service boblight restart
+```
