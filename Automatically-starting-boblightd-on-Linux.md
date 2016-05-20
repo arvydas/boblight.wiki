@@ -32,13 +32,13 @@ case "$1" in
   start)
     # master switch
       log_daemon_msg "Starting $DESC" "$NAME"
-      /sbin/start-stop-daemon --start --exec $DAEMON --background --make-pidfile --pidfile $PI$
+      /sbin/start-stop-daemon --start --exec $DAEMON --background --make-pidfile --pidfile $PIDFILE
       log_end_msg $?
     ;;
   stop)
  # master switch
       log_daemon_msg "Stopping $DESC" "$NAME"
-      /sbin/start-stop-daemon --stop --pidfile $PIDFILE --chuid $USER --exec $D$
+      /sbin/start-stop-daemon --stop --pidfile $PIDFILE --chuid $USER --exec $DAEMON
       /bin/rm -f $PIDFILE
       log_end_msg $?
     ;;
